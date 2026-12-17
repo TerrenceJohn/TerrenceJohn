@@ -26,6 +26,6 @@ Senior **Bachelor of Science in Computer Science** student at the **University o
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=TerrenceJohn&theme=shadow-orange&hide_border=true&timezone=Asia%2FManila&hide_total_contributions=true)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=TerrenceJohn&theme=tokyonight&hide_border=true&timezone=Asia%2FManila&hide_total_contributions=false&hide_longest_streak=true)](https://git.io/streak-stats)
 
 </div>
