@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi there, I'm Terrence John 👋
 
-<!--
-**TerrenceJohn/TerrenceJohn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior **Bachelor of Science in Computer Science** student at the **University of Cabuyao (Pamantasan ng Cabuyao)**, Philippines. I build full-stack web applications using modern frameworks and apply software engineering principles to turn ideas into working systems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Projects
+- **SentiRate (Adaptive API Rate Limiter)** — *Lead Developer* (Undergraduate Thesis): Programmed both the frontend and backend using **FastAPI**, Dockerized **Redis** (with Lua scripts and ZSETs), **Locust** for synthetic traffic testing, and a **React + TypeScript** monitoring dashboard deployed across two virtual machines.
+- **AuraTech** — *Backend Developer* (Collaborative Group Project): Contributed to backend development for a full-stack e-commerce web application for gaming products.
+- **LGChem Trading & Manufacturing Management System** — *Intern Developer*: Building cross-portal workflow synchronization across Credit & Collection, Accounting AR, Sales, and Customer Orders modules in JavaScript and React.
+
+---
+
+### 🛠️ Tech Stack & Tools
+- **Languages:** Python, TypeScript, JavaScript, C/C++, Java, C#
+- **Web & Backend:** React, Vite, Tailwind CSS, FastAPI, Uvicorn, Socket.IO, Recharts
+- **Infrastructure & Dev Tools:** Docker, Redis, Git, GitHub, VS Code, Unity
+- **Certifications:** Google Cloud (Eventarc & Cloud Run), AWS (Intro to ML), IBM (GenAI, Cybersecurity Essentials, Technical Support), DeepLearning.AI (GenAI with LLMs)
+
+---
+
+### 📫 Connect with me
+- **LinkedIn:** [linkedin.com/in/terrencejohnmanlapaz](https://www.linkedin.com/in/terrencejohnmanlapaz/)
+
+---
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=TerrenceJohn&theme=shadow-orange&hide_border=true&timezone=Asia%2FManila&hide_total_contributions=true)](https://git.io/streak-stats)
+
+</div>
